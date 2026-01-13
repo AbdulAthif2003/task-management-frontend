@@ -1,0 +1,70 @@
+/* Global */
+body {
+  background-color: #f4f0fa;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Header */
+.app-title {
+  color: #6a0dad;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Card */
+.task-card {
+  border-left: 6px solid #6a0dad;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.task-card:hover {
+  transform: scale(1.01);
+}
+
+/* Completed task */
+.task-completed {
+  border-left-color: green;
+  opacity: 0.85;
+}
+
+/* Buttons */
+.btn-violet {
+  background-color: #6a0dad;
+  color: white;
+}
+
+.btn-violet:hover {
+  background-color: #5a0cb0;
+  color: white;
+}
+
+/* Inputs */
+.input-box {
+  border-radius: 6px;
+}
+
+/* Filters */
+.filter-box {
+  max-width: 200px;
+}
+
+/* Deadline text */
+.deadline {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+
+.btn-violet {
+  background-color: #6a0dad !important;
+  color: white !important;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.btn-violet:hover {
+  background-color: #5a0cb0 !important;
+}
